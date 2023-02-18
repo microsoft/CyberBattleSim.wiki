@@ -25,3 +25,8 @@ Install Git for Windows on your Windows machine (not in WSL) then set up Git aut
 ```ps
 git config --global credential.helper "/mnt/c/Program\ Files/Git/mingw64/libexec/git-core/git-credential-manager.exe"
 ```
+
+
+# Setting up docker without Docker Desktop
+
+See https://nickjanetakis.com/blog/install-docker-in-wsl-2-without-docker-desktop
