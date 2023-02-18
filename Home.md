@@ -1,1 +1,1 @@
-Welcome to the Asterope wiki!
+Welcome to the CyberBattleSim wiki!
